@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-**Miecozu
+Miecozu
 
 Here are some ideas to get you started:
 
